@@ -1,15 +1,15 @@
 {
-  "version": "0.1.1",
-  "notes": "Apps you don't own can now go to the Trash.\n\n- Apps owned by the system, such as those from the App Store, go to the Trash after Finder asks for your password, as they do in Finder\n- Put Back returns them to where they were",
-  "pub_date": "2026-12-16T12:31:54.002Z",
+  "version": "0.1.2",
+  "notes": "Finder tags, and your cloud drives and the Trash in the sidebar.\n\n- Tags show as colored dots next to names; the Tags menu in the context menu adds and removes them, and Finder sees the same tags\n- The sidebar lists your tags: click one to see everything with it, from every folder, or drop items on it to tag them\n- Locations lists iCloud Drive and your other cloud drives, and the Trash, where you can empty it\n- Folders that macOS keeps from accounts you removed no longer show up\n- Right-click a cloud drive to hide it from the sidebar",
+  "pub_date": "2026-12-16T14:15:26.062Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHlVSlVBSEt2aGdoSU9NZEo5d1NDV2ZQbDlJdUlGZzA5V2Q0Vm1QbWlsaTNBVjRncG1nUEVmZ0l0c0IyM3FIb3pjOWUwMjlIeGdid2l0djJET0p5SVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0MjQ3CWZpbGU6UGFsbGV0LTAuMS4xLmFwcC50YXIuZ3oKbWFZeThOQ3BEZm5CL0o5R3JjMFZ6eVRxS08yV0lyUjduL2lDaGNJdDJDZjhDTFA1R2cyS1d1VDBFTXB1NFc4V3NGdEJtMGFyVThmRW1WMVJ1d09LQVE9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDk0a0dFZEhTVFRENDhNTnNLMTA4WkpIRno5RlQ0WDVUTjE4TlpxRnJBWWZIaUVGbnFSK2RIRGNiOW1MUUhxUURhdjFPd29rTk9SaWQ2UDNZQWVob1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwNDU0CWZpbGU6UGFsbGV0LTAuMS4yLmFwcC50YXIuZ3oKd1lEZFU4VDVBbVg1WktQZGxHOWF4bGhUaFlKUmlENTZxUlljVnNaNXJST2o3WmVlTTBDUVpYQjJGWjdtZkVrT09TSWpnM0x0T1MreUFFSHVtYmRBRHc9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.2.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHlVSlVBSEt2aGdoSU9NZEo5d1NDV2ZQbDlJdUlGZzA5V2Q0Vm1QbWlsaTNBVjRncG1nUEVmZ0l0c0IyM3FIb3pjOWUwMjlIeGdid2l0djJET0p5SVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0MjQ3CWZpbGU6UGFsbGV0LTAuMS4xLmFwcC50YXIuZ3oKbWFZeThOQ3BEZm5CL0o5R3JjMFZ6eVRxS08yV0lyUjduL2lDaGNJdDJDZjhDTFA1R2cyS1d1VDBFTXB1NFc4V3NGdEJtMGFyVThmRW1WMVJ1d09LQVE9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDk0a0dFZEhTVFRENDhNTnNLMTA4WkpIRno5RlQ0WDVUTjE4TlpxRnJBWWZIaUVGbnFSK2RIRGNiOW1MUUhxUURhdjFPd29rTk9SaWQ2UDNZQWVob1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwNDU0CWZpbGU6UGFsbGV0LTAuMS4yLmFwcC50YXIuZ3oKd1lEZFU4VDVBbVg1WktQZGxHOWF4bGhUaFlKUmlENTZxUlljVnNaNXJST2o3WmVlTTBDUVpYQjJGWjdtZkVrT09TSWpnM0x0T1MreUFFSHVtYmRBRHc9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.2.app.tar.gz"
     }
   }
 }
