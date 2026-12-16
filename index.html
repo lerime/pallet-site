@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pallet — a two-pane file manager for the Mac</title>
+  <meta name="description" content="Pallet is a fast two-pane file manager for the Mac: tabs, SFTP servers, a preview panel, a terminal, batch rename and Git status, all from the keyboard.">
+  <meta property="og:title" content="Pallet — a two-pane file manager for the Mac">
+  <meta property="og:description" content="Two panes, tabs, servers, preview, terminal and Git status, all from the keyboard.">
+  <meta property="og:image" content="https://pallet.lerimedt.com/screenshot-light.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1c1e22;
+      --muted: #646b76;
+      --faint: #9aa0aa;
+      --accent: #2f6bff;
+      --accent-text: #ffffff;
+      --border: #e4e6eb;
+      --kbd: #f0f2f5;
+      --shadow: 0 24px 60px rgba(28, 30, 34, 0.16), 0 2px 8px rgba(28, 30, 34, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141518;
+        --card: #1e1f24;
+        --text: #e9eaee;
+        --muted: #a0a6b1;
+        --faint: #6c727d;
+        --accent: #4a7dff;
+        --accent-text: #ffffff;
+        --border: #2c2e34;
+        --kbd: #2a2c32;
+        --shadow: 0 24px 60px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); }
+    main { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    section { margin-top: 96px; }
+    h2 { font-size: 30px; line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 8px; text-align: center; }
+    .lead { color: var(--muted); text-align: center; margin: 0 auto 36px; max-width: 560px; }
+
+    nav { display: flex; justify-content: flex-end; gap: 24px; padding: 20px 4px 0; font-size: 15px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--text); }
+
+    header { text-align: center; padding-top: 40px; }
+    header img { width: 112px; height: 112px; }
+    h1 { font-size: 52px; line-height: 1.05; margin: 12px 0 10px; letter-spacing: -0.025em; }
+    .tagline { color: var(--muted); font-size: 21px; margin: 0 auto 30px; max-width: 600px; }
+    .button {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--accent-text);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 28px;
+      border-radius: 12px;
+      border: 0;
+      font-size: 17px;
+    }
+    .button.quiet { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px var(--border); }
+    .button[aria-disabled="true"] { opacity: 0.55; cursor: default; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .requirements { color: var(--muted); font-size: 14px; margin-top: 14px; }
+
+    .shot { margin: 56px auto 0; max-width: 1040px; }
+    .shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .feature { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; }
+    .feature h3 { font-size: 17px; margin: 0 0 6px; }
+    .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    kbd {
+      display: inline-block;
+      min-width: 1.9em;
+      padding: 1px 7px;
+      border-radius: 6px;
+      background: var(--kbd);
+      border: 1px solid var(--border);
+      border-bottom-width: 2px;
+      font: 600 13px/1.6 -apple-system, BlinkMacSystemFont, sans-serif;
+      text-align: center;
+      color: var(--text);
+    }
+    .keys {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 0 32px;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0;
+      list-style: none;
+    }
+    .keys li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 11px 2px;
+      border-bottom: 1px solid var(--border);
+      font-size: 15px;
+    }
+    .keys .combo { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+    .keys-note { text-align: center; color: var(--muted); font-size: 15px; margin-top: 20px; }
+
+    .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; max-width: 820px; margin: 0 auto; }
+    .plan { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px; display: flex; flex-direction: column; }
+    .plan.featured { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .plan h3 { margin: 0; font-size: 19px; }
+    .price { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; margin: 8px 0 2px; }
+    .price small { font-size: 15px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+    .plan ul { margin: 18px 0 24px; padding: 0 0 0 20px; color: var(--muted); font-size: 15px; }
+    .plan li { margin: 6px 0; }
+    .plan .button { margin-top: auto; text-align: center; }
+    .trial { text-align: center; color: var(--muted); font-size: 15px; margin-top: 20px; }
+
+    .faq { max-width: 720px; margin: 0 auto; }
+    .faq details { border-bottom: 1px solid var(--border); padding: 16px 2px; }
+    .faq summary { cursor: pointer; font-weight: 600; list-style: none; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; float: right; color: var(--faint); font-weight: 400; }
+    .faq details[open] summary::after { content: "−"; }
+    .faq p { color: var(--muted); margin: 10px 0 0; font-size: 15px; }
+
+    .privacy { margin-top: 80px; text-align: center; color: var(--muted); font-size: 15px; }
+    footer { margin: 40px 0 48px; text-align: center; color: var(--faint); font-size: 13px; }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 40px; }
+      .tagline { font-size: 18px; }
+      section { margin-top: 72px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#keyboard">Keyboard</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <header>
+      <img src="icon.png" alt="">
+      <h1>Pallet</h1>
+      <p class="tagline">A fast two-pane file manager for the Mac. Your disks and your servers side by side, all from the keyboard.</p>
+      <div class="actions">
+        <a class="button" href="downloads/Pallet.dmg">Download for Mac</a>
+        <a class="button quiet" href="#pricing">Pricing</a>
+      </div>
+      <p class="requirements">Free 14-day trial · macOS 12 or later · Apple silicon and Intel</p>
+    </header>
+
+    <div class="shot">
+      <picture>
+        <source srcset="screenshot-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="screenshot-light.png" width="2880" height="1800"
+             alt="Pallet with a project folder and its Git status in the left pane, and a photo selected in the right pane with the preview panel open.">
+      </picture>
+    </div>
+
+    <section id="features">
+      <h2>Everything a file manager should do</h2>
+      <p class="lead">Built for people who move a lot of files around, and want to do it without the mouse.</p>
+      <div class="features">
+        <div class="feature">
+          <h3>Two panes, many tabs</h3>
+          <p>Copy and move between panes with <kbd>F5</kbd> and <kbd>F6</kbd>, swap them, or open the same folder on both sides. Each side keeps its own tabs.</p>
+        </div>
+        <div class="feature">
+          <h3>Servers next to your disks</h3>
+          <p>Browse SFTP servers like local folders and copy between them. Host keys are checked against known_hosts, and a changed key is refused. Other shares open through macOS.</p>
+        </div>
+        <div class="feature">
+          <h3>Preview at a glance</h3>
+          <p>Press <kbd>Space</kbd> to see images, text and file details beside the list, without opening anything.</p>
+        </div>
+        <div class="feature">
+          <h3>A terminal that follows you</h3>
+          <p>Press <kbd>F4</kbd> for a shell under your panes. It moves to whichever folder you are in.</p>
+        </div>
+        <div class="feature">
+          <h3>Rename many at once</h3>
+          <p>Replace text, add text, number files or change case across a selection, with regular expressions and a preview of every new name.</p>
+        </div>
+        <div class="feature">
+          <h3>Git status in every folder</h3>
+          <p>Modified, added and untracked files are marked in the list, with the branch in the status bar.</p>
+        </div>
+        <div class="feature">
+          <h3>At home on the Mac</h3>
+          <p>Finder-style menus, Favorites that pin files as well as folders, and an eject button for disks and disk images.</p>
+        </div>
+        <div class="feature">
+          <h3>Your keys, your way</h3>
+          <p>Every command has a shortcut, and every shortcut can be changed in Settings.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="keyboard">
+      <h2>Made for the keyboard</h2>
+      <p class="lead">A few of the shortcuts you will use every day.</p>
+      <ul class="keys">
+        <li>Switch pane <span class="combo"><kbd>Tab</kbd></span></li>
+        <li>Preview <span class="combo"><kbd>Space</kbd></span></li>
+        <li>Copy to other pane <span class="combo"><kbd>F5</kbd></span></li>
+        <li>Move to other pane <span class="combo"><kbd>F6</kbd></span></li>
+        <li>Rename <span class="combo"><kbd>F2</kbd></span></li>
+        <li>New folder <span class="combo"><kbd>F7</kbd></span></li>
+        <li>Terminal <span class="combo"><kbd>F4</kbd></span></li>
+        <li>Filter <span class="combo"><kbd>⌘</kbd><kbd>F</kbd></span></li>
+        <li>New tab <span class="combo"><kbd>⌘</kbd><kbd>T</kbd></span></li>
+        <li>Reopen closed tab <span class="combo"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>T</kbd></span></li>
+        <li>Swap panes <span class="combo"><kbd>⌘</kbd><kbd>U</kbd></span></li>
+        <li>Same folder in other pane <span class="combo"><kbd>⌥</kbd><kbd>⌘</kbd><kbd>U</kbd></span></li>
+        <li>Go to folder <span class="combo"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd></span></li>
+        <li>Connect to server <span class="combo"><kbd>⌘</kbd><kbd>K</kbd></span></li>
+      </ul>
+      <p class="keys-note">Change any of them in Settings › Keyboard <kbd>⌘</kbd><kbd>,</kbd></p>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <p class="lead">No subscription. Pay once, keep the version you have for good.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <div class="price">$0</div>
+          <ul>
+            <li>Both panes and tabs</li>
+            <li>Copy, move, rename and the Trash</li>
+            <li>Preview panel and Favorites</li>
+            <li>Every keyboard shortcut</li>
+          </ul>
+          <a class="button quiet" href="downloads/Pallet.dmg">Download</a>
+        </div>
+        <div class="plan featured">
+          <h3>Pallet License</h3>
+          <div class="price">$19 <small>one time</small></div>
+          <ul>
+            <li>Everything in Free</li>
+            <li>SFTP servers and network shares</li>
+            <li>Batch rename</li>
+            <li>Terminal panel</li>
+            <li>Git status</li>
+            <li>A year of updates; versions from that year work for good</li>
+          </ul>
+          <!-- TODO: the store's checkout link, once Paddle (or another store) is set up. -->
+          <a class="button" id="buy" href="#pricing" aria-disabled="true">Coming soon</a>
+        </div>
+      </div>
+      <p class="trial">Every download starts with a 14-day trial of everything. Afterwards Pallet keeps working on your files for free.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>What happens when the trial ends?</summary>
+          <p>Pallet keeps managing the files on your Mac for free. Servers, batch rename, the terminal panel and Git status ask for a license; enter it in Settings › License and they come back at once.</p>
+        </details>
+        <details>
+          <summary>What does “a year of updates” mean?</summary>
+          <p>Your license covers every version released in the year after you buy it, and those versions keep working for good. After that you can keep using what you have, or renew for another year of new versions.</p>
+        </details>
+        <details>
+          <summary>Does Pallet need an account or an internet connection?</summary>
+          <p>No. Licenses are checked on your Mac, without going online. The only request Pallet makes on its own is a daily check for a new version, which you can turn off in Settings.</p>
+        </details>
+        <details>
+          <summary>How are server passwords stored?</summary>
+          <p>Only in your Keychain, and only when you ask Pallet to remember them. Pallet never writes them to its settings.</p>
+        </details>
+        <details>
+          <summary>Which Macs does Pallet run on?</summary>
+          <p>macOS 12 Monterey or later, on Apple silicon and Intel. The download is signed with a Developer ID and notarized by Apple.</p>
+        </details>
+      </div>
+    </section>
+
+    <p class="privacy">No account, no analytics. Your files stay on your Mac and your servers.</p>
+
+    <footer>© 2026 Tugay Demirel</footer>
+  </main>
+</body>
+</html>
