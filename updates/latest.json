@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0",
-  "notes": "The first release of Pallet.\n\n- Two panes with tabs; copy and move between them with F5 and F6\n- SFTP servers beside your disks, with host keys checked against known_hosts\n- Preview panel (Space), terminal panel (F4), batch rename and Git status\n- Favorites, eject for disks and disk images, and shortcuts you can change in Settings\n- A 14-day trial of everything; local files stay free afterwards",
-  "pub_date": "2026-12-16T10:14:52.683Z",
+  "version": "0.1.1",
+  "notes": "Apps you don't own can now go to the Trash.\n\n- Apps owned by the system, such as those from the App Store, go to the Trash after Finder asks for your password, as they do in Finder\n- Put Back returns them to where they were",
+  "pub_date": "2026-12-16T12:31:54.002Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDNZbGZ4eCtmVWdvMHNLNXdOVmpMWTluenpVTHJVZmJEendzd3Z5NENCZkxaQ21yVXowUjA4eHZ2NlNpQnlUZHBlQWNXRmVUTCtMaDluTit5RUdhTWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE1NzE5CWZpbGU6UGFsbGV0LTAuMS4wLmFwcC50YXIuZ3oKcnAxRXZlbm4zMlFzR1ZQazdMV1BLNkIrdjBEYlo2dGFFaDllOG5QblBMeWZ3bDRoSnZEQlIxN0JmOW9SNzhVOUo5SW9QK1hGd0FueDRuT2RhRWkxREE9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHlVSlVBSEt2aGdoSU9NZEo5d1NDV2ZQbDlJdUlGZzA5V2Q0Vm1QbWlsaTNBVjRncG1nUEVmZ0l0c0IyM3FIb3pjOWUwMjlIeGdid2l0djJET0p5SVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0MjQ3CWZpbGU6UGFsbGV0LTAuMS4xLmFwcC50YXIuZ3oKbWFZeThOQ3BEZm5CL0o5R3JjMFZ6eVRxS08yV0lyUjduL2lDaGNJdDJDZjhDTFA1R2cyS1d1VDBFTXB1NFc4V3NGdEJtMGFyVThmRW1WMVJ1d09LQVE9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.1.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDNZbGZ4eCtmVWdvMHNLNXdOVmpMWTluenpVTHJVZmJEendzd3Z5NENCZkxaQ21yVXowUjA4eHZ2NlNpQnlUZHBlQWNXRmVUTCtMaDluTit5RUdhTWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE1NzE5CWZpbGU6UGFsbGV0LTAuMS4wLmFwcC50YXIuZ3oKcnAxRXZlbm4zMlFzR1ZQazdMV1BLNkIrdjBEYlo2dGFFaDllOG5QblBMeWZ3bDRoSnZEQlIxN0JmOW9SNzhVOUo5SW9QK1hGd0FueDRuT2RhRWkxREE9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHlVSlVBSEt2aGdoSU9NZEo5d1NDV2ZQbDlJdUlGZzA5V2Q0Vm1QbWlsaTNBVjRncG1nUEVmZ0l0c0IyM3FIb3pjOWUwMjlIeGdid2l0djJET0p5SVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0MjQ3CWZpbGU6UGFsbGV0LTAuMS4xLmFwcC50YXIuZ3oKbWFZeThOQ3BEZm5CL0o5R3JjMFZ6eVRxS08yV0lyUjduL2lDaGNJdDJDZjhDTFA1R2cyS1d1VDBFTXB1NFc4V3NGdEJtMGFyVThmRW1WMVJ1d09LQVE9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.1.app.tar.gz"
     }
   }
 }
