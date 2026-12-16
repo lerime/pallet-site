@@ -1,15 +1,15 @@
 {
-  "version": "0.1.2",
-  "notes": "Finder tags, and your cloud drives and the Trash in the sidebar.\n\n- Tags show as colored dots next to names; the Tags menu in the context menu adds and removes them, and Finder sees the same tags\n- The sidebar lists your tags: click one to see everything with it, from every folder, or drop items on it to tag them\n- Locations lists iCloud Drive and your other cloud drives, and the Trash, where you can empty it\n- Folders that macOS keeps from accounts you removed no longer show up\n- Right-click a cloud drive to hide it from the sidebar",
-  "pub_date": "2026-12-16T14:15:26.062Z",
+  "version": "0.1.3",
+  "notes": "Make your own tags, in any of Finder's colors, and manage them from the sidebar.\n\n- New Tag and Add Tag let you pick a name and a color\n- Right-click a tag in the sidebar to rename it, change its color, delete it or remove it from the sidebar, as in Finder\n- All Tags, at the end of the sidebar's Tags, lists every tag, including ones found on your files, and picks which ones the sidebar shows\n- Tags now keep their colors when Pallet puts them on items, so Finder shows them in color\n- The sidebar shows your tags with the names Finder gives them in your language",
+  "pub_date": "2026-12-16T15:34:46.249Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDk0a0dFZEhTVFRENDhNTnNLMTA4WkpIRno5RlQ0WDVUTjE4TlpxRnJBWWZIaUVGbnFSK2RIRGNiOW1MUUhxUURhdjFPd29rTk9SaWQ2UDNZQWVob1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwNDU0CWZpbGU6UGFsbGV0LTAuMS4yLmFwcC50YXIuZ3oKd1lEZFU4VDVBbVg1WktQZGxHOWF4bGhUaFlKUmlENTZxUlljVnNaNXJST2o3WmVlTTBDUVpYQjJGWjdtZkVrT09TSWpnM0x0T1MreUFFSHVtYmRBRHc9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.2.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDc1NjFyMkU1K2NBV1dlajI4RnR0RVpISHFIUmRFVndHQzNkUENlS25QUEZOU3g0VTc0YWR6NlVFUkpLOFBwcXl0bXFhRS9qb0VqdGswT2NLcWpYQnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM0MzQ4CWZpbGU6UGFsbGV0LTAuMS4zLmFwcC50YXIuZ3oKL2dQVm5PeVRHMitzSFZvK0dEaTFXOTZmL2tFZVlwUzNoaXp5S1lsSUdibkNoME9od1JoQlFFeFFORnFaTXhWZWdrdU1YWVZhTHVub3FlQm96OHZYQUE9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.3.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDk0a0dFZEhTVFRENDhNTnNLMTA4WkpIRno5RlQ0WDVUTjE4TlpxRnJBWWZIaUVGbnFSK2RIRGNiOW1MUUhxUURhdjFPd29rTk9SaWQ2UDNZQWVob1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwNDU0CWZpbGU6UGFsbGV0LTAuMS4yLmFwcC50YXIuZ3oKd1lEZFU4VDVBbVg1WktQZGxHOWF4bGhUaFlKUmlENTZxUlljVnNaNXJST2o3WmVlTTBDUVpYQjJGWjdtZkVrT09TSWpnM0x0T1MreUFFSHVtYmRBRHc9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.2.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDc1NjFyMkU1K2NBV1dlajI4RnR0RVpISHFIUmRFVndHQzNkUENlS25QUEZOU3g0VTc0YWR6NlVFUkpLOFBwcXl0bXFhRS9qb0VqdGswT2NLcWpYQnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM0MzQ4CWZpbGU6UGFsbGV0LTAuMS4zLmFwcC50YXIuZ3oKL2dQVm5PeVRHMitzSFZvK0dEaTFXOTZmL2tFZVlwUzNoaXp5S1lsSUdibkNoME9od1JoQlFFeFFORnFaTXhWZWdrdU1YWVZhTHVub3FlQm96OHZYQUE9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.3.app.tar.gz"
     }
   }
 }
