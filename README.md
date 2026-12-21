@@ -7,8 +7,8 @@ Website and update feed for Pallet, served by GitHub Pages.
 - `releases.html`: "What's new", every release's notes, written by
   `scripts/release-notes-page.mjs` in the Pallet repo (`scripts/publish.sh` runs it); don't edit it
   by hand
-- `screenshot-*.png`, `spotlight-*.png`: the app, light and dark, from the browser preview's demo
-  files
+- `screenshot-*.png`, `spotlight-*.png`, `theme-*.png`: the app, light and dark, from the browser
+  preview's demo files
 - `updates/latest.json`: the signed update feed every copy of Pallet reads, written by
   `scripts/publish.sh` in the Pallet repo
 - `updates/`: one `.app.tar.gz` per version, for the in-app updater

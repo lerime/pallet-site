@@ -159,6 +159,12 @@ h1 { font-size: 56px; line-height: 1.05; margin: 12px 0 12px; letter-spacing: -0
 .spot-shot.dialog { padding: 0 4% 40px; }
 .spot-shot.dialog img { border-radius: 12px; border-bottom: 1px solid var(--border); box-shadow: var(--shadow); }
 
+/* Themes: the same window in a few of them. */
+.spot-shot.themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; padding-bottom: 36px; }
+.spot-shot.themes figure { margin: 0; }
+.spot-shot.themes img { border-radius: 10px; border-bottom: 1px solid var(--border); box-shadow: 0 8px 28px rgba(28, 30, 34, 0.1); }
+.spot-shot.themes figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-top: 10px; }
+
 .tile-icon {
   display: inline-grid;
   place-items: center;
@@ -281,6 +287,7 @@ footer { margin: 40px 0 48px; text-align: center; color: var(--faint); font-size
   .spot-copy { grid-template-columns: 1fr; margin-bottom: 22px; }
   .spot-copy h3 { font-size: 22px; }
   .spot-shot.dialog { padding: 0 0 24px; }
+  .spot-shot.themes { gap: 12px; padding-bottom: 22px; }
   .release { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
