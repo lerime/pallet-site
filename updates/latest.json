@@ -1,15 +1,15 @@
 {
-  "version": "0.1.4",
-  "notes": "An Icons view with previews of your pictures, a search that looks into subfolders, and copy and paste with Finder.\n\n- View as Icons (⌘1) shows each folder as a grid of large icons, with previews of pictures, videos and documents; View as List (⌘2) goes back, and each tab keeps its own view\n- The filter can search subfolders and file contents, with options for kind, date, glob patterns and regular expressions\n- Copy in Pallet and paste in Finder, or the other way around; Paste Clipboard Contents saves a copied picture or text as a file\n- Right-click the list's header to choose its columns, including the new Date Created, Extension and Tags\n- Compare Files shows two text files side by side (Pro)\n- A New File button in the toolbar\n- Each pane now keeps its own column widths\n- A clearer message when Pallet can't reach the update server",
-  "pub_date": "2026-12-17T13:05:56.712Z",
+  "version": "0.1.5",
+  "notes": "Make Pallet yours: light or dark, six themes and eight accent colors, in Settings › Appearance.\n\n- Choose Auto, Light or Dark for the whole app, menus and dialogs included; Pallet opens in your choice next time\n- Six themes, each with its own light and dark colors: Pallet, Graphite, Slate, Forest, Sand and Rose\n- Eight accent colors for selections, buttons and the terminal's cursor, or the theme's own",
+  "pub_date": "2026-12-21T10:41:36.782Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHlPbytKZVltRWFxa0pUNlF5b1h3OEZmR0pwZHpnc0x5dEtLYjRKOEtxVUdGakE1ZzVPTDRpNzlHT29iREovMnJkK2pEeWIvRWh1cUlNU2ZFWFBaV0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTEyNDI1CWZpbGU6UGFsbGV0LTAuMS40LmFwcC50YXIuZ3oKbExvaFJIWFFlVWdFV2dMcXVOeHorS2RFS3dIYzh5N01FUU1BbzUwLzEyelFad2ROZ3lIOENQbkx4Mlkzb1RsYlZFZ2pMZXllZkRid0k3Zm8xZDdoRGc9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.4.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHhGT2d6N3p4TllPaG1makZaU0FqQUIzZHZ0VFRBZ0l5ZGxEYjBXR2l5SjV4MlVIdUdZMkdMSnVrZlQ3bDVOUmNOakI1S214Wk91a2R1RXRLeUFvYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ5NjM0CWZpbGU6UGFsbGV0LTAuMS41LmFwcC50YXIuZ3oKbjhHRjNBTjRBci82T0lCY3dBV0V3WmVBSkJFcnlFdEhkdXI2WnpuMnF4eDFGaGZWTEU4TUFJZlU3UzBjb2tRdGZFdUZsVWo2Q3lGQUZmaXRLcWVoREE9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.5.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHlPbytKZVltRWFxa0pUNlF5b1h3OEZmR0pwZHpnc0x5dEtLYjRKOEtxVUdGakE1ZzVPTDRpNzlHT29iREovMnJkK2pEeWIvRWh1cUlNU2ZFWFBaV0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTEyNDI1CWZpbGU6UGFsbGV0LTAuMS40LmFwcC50YXIuZ3oKbExvaFJIWFFlVWdFV2dMcXVOeHorS2RFS3dIYzh5N01FUU1BbzUwLzEyelFad2ROZ3lIOENQbkx4Mlkzb1RsYlZFZ2pMZXllZkRid0k3Zm8xZDdoRGc9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.4.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHhGT2d6N3p4TllPaG1makZaU0FqQUIzZHZ0VFRBZ0l5ZGxEYjBXR2l5SjV4MlVIdUdZMkdMSnVrZlQ3bDVOUmNOakI1S214Wk91a2R1RXRLeUFvYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ5NjM0CWZpbGU6UGFsbGV0LTAuMS41LmFwcC50YXIuZ3oKbjhHRjNBTjRBci82T0lCY3dBV0V3WmVBSkJFcnlFdEhkdXI2WnpuMnF4eDFGaGZWTEU4TUFJZlU3UzBjb2tRdGZFdUZsVWo2Q3lGQUZmaXRLcWVoREE9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.5.app.tar.gz"
     }
   }
 }
