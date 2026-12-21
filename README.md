@@ -3,7 +3,12 @@
 Website and update feed for Pallet, served by GitHub Pages.
 
 - `index.html`: the page, with the download, pricing and questions
-- `screenshot-light.png`, `screenshot-dark.png`: the app, from the browser preview's demo files
+- `site.css`: the styles both pages share
+- `releases.html`: "What's new", every release's notes, written by
+  `scripts/release-notes-page.mjs` in the Pallet repo (`scripts/publish.sh` runs it); don't edit it
+  by hand
+- `screenshot-*.png`, `spotlight-*.png`: the app, light and dark, from the browser preview's demo
+  files
 - `updates/latest.json`: the signed update feed every copy of Pallet reads, written by
   `scripts/publish.sh` in the Pallet repo
 - `updates/`: one `.app.tar.gz` per version, for the in-app updater
