@@ -320,9 +320,9 @@
       </div>
     </section>
 
-    <p class="privacy">No account, no analytics. Your files stay on your Mac and your servers.</p>
+    <p class="privacy">The app has no account and no analytics, and your files stay on your Mac and your servers. This website counts visits with <a href="https://www.goatcounter.com">GoatCounter</a>, without cookies.</p>
 
-    <footer>© 2026 Tugay Demirel · <a href="releases.html">What’s new</a></footer>
+    <footer>© 2026 Tugay Demirel · <a href="releases.html">What’s new</a><span class="visits" hidden></span></footer>
   </main>
   <script>
     // Fade cards in as they scroll into view. Nothing is hidden without this script, without
@@ -342,5 +342,6 @@
       items.forEach((item) => seen.observe(item));
     }
   </script>
+  <script src="visits.js" defer></script>
 </body>
 </html>

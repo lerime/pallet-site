@@ -4,6 +4,10 @@ Website and update feed for Pallet, served by GitHub Pages.
 
 - `index.html`: the page, with the download, pricing and questions
 - `site.css`: the styles both pages share
+- `visits.js`: counts visits with GoatCounter (no cookies) and shows the total in both footers;
+  the GoatCounter code is set here
+- `count.js`: GoatCounter's counting script (count.v5.js, ISC license), served from this site
+  rather than gc.zgo.at
 - `releases.html`: "What's new", every release's notes, written by
   `scripts/release-notes-page.mjs` in the Pallet repo (`scripts/publish.sh` runs it); don't edit it
   by hand

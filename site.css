@@ -245,7 +245,7 @@ kbd {
 .faq details[open] summary::after { content: "−"; }
 .faq p { color: var(--muted); margin: 10px 0 0; font-size: 15px; }
 
-.privacy { margin-top: 88px; text-align: center; color: var(--muted); font-size: 15px; }
+.privacy { max-width: 640px; margin: 88px auto 0; text-align: center; color: var(--muted); font-size: 15px; text-wrap: balance; }
 footer { margin: 40px 0 48px; text-align: center; color: var(--faint); font-size: 13px; }
 
 /* What's new (releases.html). */
