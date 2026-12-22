@@ -1,15 +1,15 @@
 {
-  "version": "0.1.5",
-  "notes": "Make Pallet yours: light or dark, six themes and eight accent colors, in Settings › Appearance.\n\n- Choose Auto, Light or Dark for the whole app, menus and dialogs included; Pallet opens in your choice next time\n- Six themes, each with its own light and dark colors: Pallet, Graphite, Slate, Forest, Sand and Rose\n- Eight accent colors for selections, buttons and the terminal's cursor, or the theme's own",
-  "pub_date": "2026-12-21T10:41:36.782Z",
+  "version": "0.1.6",
+  "notes": "List columns resize the way they do in Finder, and Compare Files marks the exact words that changed.\n\n- Drag the line at a column's right edge to resize only that column; the others keep their widths\n- In a narrow pane every column you chose stays, and the list scrolls sideways to show them all\n- Reset Column Widths, in the menu you get by right-clicking the list's header, brings back the defaults\n- Sizes are centered in a narrower Size column\n- Compare Files marks the changed words inside a line, counts the changed, added and removed lines, and wraps long lines between words (Pro)",
+  "pub_date": "2026-12-22T16:33:02.194Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHhGT2d6N3p4TllPaG1makZaU0FqQUIzZHZ0VFRBZ0l5ZGxEYjBXR2l5SjV4MlVIdUdZMkdMSnVrZlQ3bDVOUmNOakI1S214Wk91a2R1RXRLeUFvYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ5NjM0CWZpbGU6UGFsbGV0LTAuMS41LmFwcC50YXIuZ3oKbjhHRjNBTjRBci82T0lCY3dBV0V3WmVBSkJFcnlFdEhkdXI2WnpuMnF4eDFGaGZWTEU4TUFJZlU3UzBjb2tRdGZFdUZsVWo2Q3lGQUZmaXRLcWVoREE9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.5.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHp0bG5ZT2V4dXlrYWdMMitpV1pwYzQ4V0ZGbXZscnNOV01EdWI5YXZSOW9GZ1lZTVY0WU5Cb1EzSXdiTThvUG13cGdDQjNKL2JOSmxlcG9NSkV4T3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU3MTIyCWZpbGU6UGFsbGV0LTAuMS42LmFwcC50YXIuZ3oKTk80QlIzc1Y2WGRNTXYvc3RpM3VqS3RxV1REYWE3dzZxditDMzNYZjdYaENTME1EWXB5VnlpSllqczRrVmU1TUlVdmNQRmZHSE5OUVF2c0RJa29iQ3c9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.6.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHhGT2d6N3p4TllPaG1makZaU0FqQUIzZHZ0VFRBZ0l5ZGxEYjBXR2l5SjV4MlVIdUdZMkdMSnVrZlQ3bDVOUmNOakI1S214Wk91a2R1RXRLeUFvYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ5NjM0CWZpbGU6UGFsbGV0LTAuMS41LmFwcC50YXIuZ3oKbjhHRjNBTjRBci82T0lCY3dBV0V3WmVBSkJFcnlFdEhkdXI2WnpuMnF4eDFGaGZWTEU4TUFJZlU3UzBjb2tRdGZFdUZsVWo2Q3lGQUZmaXRLcWVoREE9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.5.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHp0bG5ZT2V4dXlrYWdMMitpV1pwYzQ4V0ZGbXZscnNOV01EdWI5YXZSOW9GZ1lZTVY0WU5Cb1EzSXdiTThvUG13cGdDQjNKL2JOSmxlcG9NSkV4T3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU3MTIyCWZpbGU6UGFsbGV0LTAuMS42LmFwcC50YXIuZ3oKTk80QlIzc1Y2WGRNTXYvc3RpM3VqS3RxV1REYWE3dzZxditDMzNYZjdYaENTME1EWXB5VnlpSllqczRrVmU1TUlVdmNQRmZHSE5OUVF2c0RJa29iQ3c9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.6.app.tar.gz"
     }
   }
 }
