@@ -1,15 +1,15 @@
 {
-  "version": "0.1.6",
-  "notes": "List columns resize the way they do in Finder, and Compare Files marks the exact words that changed.\n\n- Drag the line at a column's right edge to resize only that column; the others keep their widths\n- In a narrow pane every column you chose stays, and the list scrolls sideways to show them all\n- Reset Column Widths, in the menu you get by right-clicking the list's header, brings back the defaults\n- Sizes are centered in a narrower Size column\n- Compare Files marks the changed words inside a line, counts the changed, added and removed lines, and wraps long lines between words (Pro)",
-  "pub_date": "2026-12-22T16:33:02.194Z",
+  "version": "0.1.7",
+  "notes": "Select files by dragging a rectangle around them, and drag them straight into other apps.\n\n- Drag from empty space, or from the empty part of a row that isn't selected, to select everything the rectangle touches; hold ⇧ to add to the selection or ⌘ to flip it, and press Esc to go back\n- Drag files out of the window into another app, such as a browser's upload box; the originals stay where they are\n- Files on servers can't be dragged to other apps yet, and Pallet says so when you try\n- Files dragged in from Finder land in the folder under the pointer on Retina screens\n- Pressing Esc during a drag keeps your selection",
+  "pub_date": "2026-12-23T21:23:41.394Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHp0bG5ZT2V4dXlrYWdMMitpV1pwYzQ4V0ZGbXZscnNOV01EdWI5YXZSOW9GZ1lZTVY0WU5Cb1EzSXdiTThvUG13cGdDQjNKL2JOSmxlcG9NSkV4T3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU3MTIyCWZpbGU6UGFsbGV0LTAuMS42LmFwcC50YXIuZ3oKTk80QlIzc1Y2WGRNTXYvc3RpM3VqS3RxV1REYWE3dzZxditDMzNYZjdYaENTME1EWXB5VnlpSllqczRrVmU1TUlVdmNQRmZHSE5OUVF2c0RJa29iQ3c9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.6.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDhBem1zS1g1R3o5cjJSek9ZY0dDazZ1TW5mM1lTMTFPMmUybWphZ2ZCemZMbWlZQU9sVThiMldOOUpZWngyUDJkOWFXV013WW50c3hUS2hLSkRCQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwOTE1CWZpbGU6UGFsbGV0LTAuMS43LmFwcC50YXIuZ3oKS0dLZXY4R3RJQ1VVaGs0ZDl6anFmMW5qQmNsaW05T00zbVFmK2w5N3o0UnZBb2FycVBQdUtMbllMZjBWQUVkQXlIQ3BZMG1TaHcrQWhRR1AvMnd4QWc9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.7.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVHp0bG5ZT2V4dXlrYWdMMitpV1pwYzQ4V0ZGbXZscnNOV01EdWI5YXZSOW9GZ1lZTVY0WU5Cb1EzSXdiTThvUG13cGdDQjNKL2JOSmxlcG9NSkV4T3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU3MTIyCWZpbGU6UGFsbGV0LTAuMS42LmFwcC50YXIuZ3oKTk80QlIzc1Y2WGRNTXYvc3RpM3VqS3RxV1REYWE3dzZxditDMzNYZjdYaENTME1EWXB5VnlpSllqczRrVmU1TUlVdmNQRmZHSE5OUVF2c0RJa29iQ3c9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.6.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDhBem1zS1g1R3o5cjJSek9ZY0dDazZ1TW5mM1lTMTFPMmUybWphZ2ZCemZMbWlZQU9sVThiMldOOUpZWngyUDJkOWFXV013WW50c3hUS2hLSkRCQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwOTE1CWZpbGU6UGFsbGV0LTAuMS43LmFwcC50YXIuZ3oKS0dLZXY4R3RJQ1VVaGs0ZDl6anFmMW5qQmNsaW05T00zbVFmK2w5N3o0UnZBb2FycVBQdUtMbllMZjBWQUVkQXlIQ3BZMG1TaHcrQWhRR1AvMnd4QWc9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.7.app.tar.gz"
     }
   }
 }
