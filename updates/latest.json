@@ -1,15 +1,15 @@
 {
-  "version": "0.1.7",
-  "notes": "Select files by dragging a rectangle around them, and drag them straight into other apps.\n\n- Drag from empty space, or from the empty part of a row that isn't selected, to select everything the rectangle touches; hold ⇧ to add to the selection or ⌘ to flip it, and press Esc to go back\n- Drag files out of the window into another app, such as a browser's upload box; the originals stay where they are\n- Files on servers can't be dragged to other apps yet, and Pallet says so when you try\n- Files dragged in from Finder land in the folder under the pointer on Retina screens\n- Pressing Esc during a drag keeps your selection",
-  "pub_date": "2026-12-23T21:23:41.394Z",
+  "version": "0.1.8",
+  "notes": "Pallet keeps its place in the Dock after an update.\n\n- After installing an update, Pallet quits first and then opens again, so the Dock no longer adds a second icon next to the one you keep there\n- This update is still installed the old way and can add that second icon one last time: quit Pallet, then open it from your own icon",
+  "pub_date": "2026-12-25T18:05:37.003Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDhBem1zS1g1R3o5cjJSek9ZY0dDazZ1TW5mM1lTMTFPMmUybWphZ2ZCemZMbWlZQU9sVThiMldOOUpZWngyUDJkOWFXV013WW50c3hUS2hLSkRCQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwOTE1CWZpbGU6UGFsbGV0LTAuMS43LmFwcC50YXIuZ3oKS0dLZXY4R3RJQ1VVaGs0ZDl6anFmMW5qQmNsaW05T00zbVFmK2w5N3o0UnZBb2FycVBQdUtMbllMZjBWQUVkQXlIQ3BZMG1TaHcrQWhRR1AvMnd4QWc9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.7.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDIxdExoTzVIc1hmWVlhQkJRZmFxZG93NXJCUFdPclBnQThUcWVFUUpSUDdsUDM4YjNFbWVDSFNUdUxOdTN0aW5XQkxKeFA3aWlsTUlSZTRPQldkVFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIxODYxCWZpbGU6UGFsbGV0LTAuMS44LmFwcC50YXIuZ3oKakRqRkZCbHJkVSs3bVlsQkxxbzk1VVJpRDdlenlORVlDRWo3MitzaElyV1ZZaGRyMmJURDZtTWNISzc4cHluZHFuMWhWVC8yR0VDUmY1QmR6OFcwREE9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.8.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDhBem1zS1g1R3o5cjJSek9ZY0dDazZ1TW5mM1lTMTFPMmUybWphZ2ZCemZMbWlZQU9sVThiMldOOUpZWngyUDJkOWFXV013WW50c3hUS2hLSkRCQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYwOTE1CWZpbGU6UGFsbGV0LTAuMS43LmFwcC50YXIuZ3oKS0dLZXY4R3RJQ1VVaGs0ZDl6anFmMW5qQmNsaW05T00zbVFmK2w5N3o0UnZBb2FycVBQdUtMbllMZjBWQUVkQXlIQ3BZMG1TaHcrQWhRR1AvMnd4QWc9PQo=",
-      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.7.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHoyQzRVMGUzVDIxdExoTzVIc1hmWVlhQkJRZmFxZG93NXJCUFdPclBnQThUcWVFUUpSUDdsUDM4YjNFbWVDSFNUdUxOdTN0aW5XQkxKeFA3aWlsTUlSZTRPQldkVFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIxODYxCWZpbGU6UGFsbGV0LTAuMS44LmFwcC50YXIuZ3oKakRqRkZCbHJkVSs3bVlsQkxxbzk1VVJpRDdlenlORVlDRWo3MitzaElyV1ZZaGRyMmJURDZtTWNISzc4cHluZHFuMWhWVC8yR0VDUmY1QmR6OFcwREE9PQo=",
+      "url": "https://pallet.lerimedt.com/updates/Pallet-0.1.8.app.tar.gz"
     }
   }
 }
